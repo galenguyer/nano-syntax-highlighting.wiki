@@ -1,0 +1,2 @@
+- https://github.com/scopatz/nanorc/issues/138
+- https://github.com/scopatz/nanorc/pull/398
